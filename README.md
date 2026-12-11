@@ -110,3 +110,8 @@ localStorage.VACTRAK_URL = 'https://YOUR_API_HOST'
 | `npm run build:api` / `build:web` | Production builds |
 | `npm test` | API unit tests |
 | `npm run db` | Docker Compose Postgres |
+
+## Author
+
+- GitHub: https://github.com/mankey-ru
+- LinkedIn: https://www.linkedin.com/in/pavel-pro

@@ -3,6 +3,7 @@
 	"version": "2.0.0",
 	"private": true,
 	"description": "VacTrak monorepo — Nest API + Nuxt SSR web",
+	"author": "https://github.com/mankey-ru",
 	"license": "UNLICENSED",
 	"workspaces": [
 		"apps/*",
